@@ -4,7 +4,7 @@ System settings can be found in the bottom right corner of the options page.
 
 ## Prevent browser shutdown on last tab close
 
-This option determines how the extension behaves when you only have one tab open and that tab gets closed because it has been blacklisted.
+This option determines how the extension behaves when you only have one tab open and that tab gets closed because it's blacklisted.
 
 If checked:
 * The extension will open a new tab pointing to `about:blank` before closing the tab to prevent the browser from shutting down which happens when you close the last tab.
