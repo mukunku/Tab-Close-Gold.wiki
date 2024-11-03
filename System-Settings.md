@@ -7,10 +7,10 @@ System settings can be found in the bottom right corner of the options page.
 This option determines how the extension behaves when you only have one tab open and that tab gets closed because it's blacklisted.
 
 If checked:
-* The extension will open a new tab pointing to `about:blank` before closing the tab to prevent the browser from shutting down which happens when you close the last tab.
+* The extension will open a new tab pointing to `about:blank` before closing the blacklisted tab to prevent the browser from shutting down which happens when you close the last tab.
 
 If unchecked:
-* The extension will not open an additional tab when closing the tab. And since it is the last tab being closed, the browser will shutdown due to this.
+* The extension will not open an additional tab before closing the last tab. So when the tab gets closed the browser will shutdown.
 
 It is recommended to leave this option checked unless you have a specific use-case for the scenario above.
 
