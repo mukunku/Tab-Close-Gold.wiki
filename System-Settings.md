@@ -4,12 +4,15 @@ System settings can be found in the bottom right corner of the options page.
 
 ## Prevent browser shutdown on last tab close
 
-When checked:
-* It will prevent the browser from shutting down if the last tab is closed.
-* It does this by creating a new new tab pointing to `about:blank` and then closing the blacklisted tab.
-* This ensures that the browser remains open even when all other tabs are closed.
+This option determines how the extension behaves when you only have one tab open and that tab gets closed because it has been blacklisted.
 
-If unchecked and you have a single tab open and that tab gets auto closed: the extension will close that tab and consequently the entire web browser.
+If checked:
+* The extension will open a new tab pointing to `about:blank` before closing the tab to prevent the browser from shutting down which happens when you close the last tab.
+
+If unchecked:
+* The extension will not open an additional tab when closing the tab. And since it is the last tab being closed, the browser will shutdown due to this.
+
+It is recommended to leave this option checked unless you have a specific use-case for the scenario above.
 
 ## Extension logs
 
