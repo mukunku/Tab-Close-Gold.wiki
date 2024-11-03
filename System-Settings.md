@@ -10,7 +10,7 @@ If checked:
 * The extension will open a new tab pointing to `about:blank` before closing the blacklisted tab to prevent the browser from shutting down which happens when you close the last tab.
 
 If unchecked:
-* The extension will not open an additional tab before closing the last tab. So when the tab gets closed the browser will shutdown.
+* The extension will not open an additional tab before closing the last tab. So when the blacklisted tab gets closed the browser will shutdown since it was the only tab.
 
 It is recommended to leave this option checked unless you have a specific use-case for the scenario above.
 
