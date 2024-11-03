@@ -12,7 +12,7 @@ If checked:
 If unchecked:
 * The extension will not open an additional tab before closing the last tab. So when the blacklisted tab gets closed the browser will shutdown since it was the only tab.
 
-It is recommended to leave this option checked unless you have a specific use-case for changing it.
+It is recommended to leave this option checked unless you have a specific use-case for disabling it.
 
 ## Extension logs
 
