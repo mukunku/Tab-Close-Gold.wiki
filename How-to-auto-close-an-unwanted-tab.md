@@ -1,5 +1,3 @@
-# How to auto close an unwanted tab
-
 There are a few ways you can blacklist tabs so they are auto closed.
 
 ## Blacklist a URL from the extension shortcut
