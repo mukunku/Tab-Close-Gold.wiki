@@ -6,7 +6,7 @@ System settings can be found in the bottom right corner of the options page.
 
 This option determines how the extension behaves when you only have one tab open and that tab gets auto closed because it's blacklisted.
 
-If checked:
+If checked (default):
 * The extension will open a new blank tab before closing the blacklisted tab to prevent the browser from shutting down which happens when you close the last tab.
 
 If unchecked:
