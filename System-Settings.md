@@ -1,6 +1,6 @@
 System settings can be found in the bottom right corner of the options page.
 
-<img width="401" alt="image" src="https://github.com/user-attachments/assets/f691ece0-6d5b-4cbf-b53a-8b4df9d2b6f3">
+<img width="355" alt="system settings popup" src="https://github.com/user-attachments/assets/7d6410f5-14ad-485d-b0fe-0ebfe9576899" />
 
 ## Prevent browser shutdown on last tab close
 
@@ -22,6 +22,14 @@ This option will open a dialog showing log messages for the extension. By defaul
 
 This will open a textbox in the bottom of the options page that lets users export and import settings for the extension.
 
+## Dark mode
+
+By default the options page will match your system's preferred theme. This setting can be toggled to configure the theme manually.
+
 ## Factory reset
 
 This option will delete all user settings allowing for a fresh start using the extension. 
+
+## User guide
+
+Provides a link to the [wiki homepage](https://github.com/mukunku/Tab-Close-Gold/wiki).
