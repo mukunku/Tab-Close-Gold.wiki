@@ -4,11 +4,11 @@ There are a few ways you can blacklist tabs so they are auto closed.
 
 This is the simplest way to configure a url to auto close. Simply click on the extension icon while on the site you'd like to blacklist and select the `Blacklist current site` option
 
-<img alt="extension quick access menu" src="https://github.com/mukunku/Tab-Close-Gold/assets/4502154/6f0ceb85-4638-4886-8629-f6602436a4f5" width=200><br>
+<a href="https://github.com/mukunku/Tab-Close-Gold/assets/4502154/6f0ceb85-4638-4886-8629-f6602436a4f5"><img alt="extension quick access menu" src="https://github.com/mukunku/Tab-Close-Gold/assets/4502154/6f0ceb85-4638-4886-8629-f6602436a4f5" width=200></a><br>
 
 The extension will then ask you to confirm the url that will be blacklisted
 
-<img width="200" alt="dialog to confirm blacklist url" src="https://github.com/mukunku/Tab-Close-Gold/assets/4502154/f07c3f74-eea2-4e0a-a174-c3f96b5ab3cc"><br>
+<a href="https://github.com/mukunku/Tab-Close-Gold/assets/4502154/f07c3f74-eea2-4e0a-a174-c3f96b5ab3cc"><img width="200" alt="dialog to confirm blacklist url" src="https://github.com/mukunku/Tab-Close-Gold/assets/4502154/f07c3f74-eea2-4e0a-a174-c3f96b5ab3cc"></a><br>
 
 Now any time that website is opened in a tab that tab will get auto closed!
 
